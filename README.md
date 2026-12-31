@@ -21,6 +21,8 @@ This is an independent implementation in this repository. It does not copy code 
 | Ratatouille | Croptopia vegetables through shared food tags | Ratatouille |
 | Vegetable Noodles | Croptopia vegetables through shared food tags | Vegetable Noodles |
 | Tomato Sauce | Croptopia tomatoes and onions | Tomato Sauce |
+| Pumpkin Soup | Croptopia onions, garlic, pepper and pumpkin | Croptopia Pumpkin Soup |
+| Steamed Crab | Croptopia crab and water bottle tags | Croptopia Steamed Crab |
 
 Recipes use Farmer's Delight's native `farmersdelight:cooking` type and are server-authoritative data. The Croptopia-specific ingredients are drawn from its registered items and common tags.
 
@@ -30,7 +32,7 @@ Recipes use Farmer's Delight's native `farmersdelight:cooking` type and are serv
 - `c:foods/fruit` includes Croptopia's `#c:fruits` tag.
 - Crop-specific bridges are provided for Croptopia onion, rice, and tomato.
 
-These shared tags allow Farmer's Delight recipes and other compatible mods to accept Croptopia produce wherever they use the corresponding common food tag.
+These shared tags allow Farmer's Delight recipes and other compatible mods to accept Croptopia produce wherever they use the corresponding common food tag. Two Croptopia cooking-pot recipes (Pumpkin Soup and Steamed Crab) are also ported to Farmer's Delight's cooking-pot recipe type, so the Croptopia cooking-pot item is not required for those conversions.
 
 ## Install
 
