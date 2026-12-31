@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.5,
+  "ingredients": [
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:onions"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:tomato_sauce"
+  }
+}
