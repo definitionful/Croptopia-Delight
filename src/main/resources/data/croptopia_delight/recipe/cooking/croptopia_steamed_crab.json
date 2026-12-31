@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.8,
+  "cookingtime": 200,
+  "ingredients": [
+    {
+      "tag": "c:crabs"
+    },
+    {
+      "tag": "c:water_bottles"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "croptopia:steamed_crab"
+  }
+}
