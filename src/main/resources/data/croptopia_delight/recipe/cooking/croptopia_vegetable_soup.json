@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.8,
+  "ingredients": [
+    { "item": "croptopia:tomato" },
+    { "item": "croptopia:onion" },
+    { "item": "croptopia:potato" },
+    { "tag": "c:crops/carrot" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:vegetable_soup"
+  }
+}
