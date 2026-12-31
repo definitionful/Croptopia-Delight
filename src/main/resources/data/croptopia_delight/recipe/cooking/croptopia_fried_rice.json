@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    { "item": "croptopia:rice" },
+    { "tag": "c:eggs" },
+    { "tag": "c:crops/carrot" },
+    { "item": "croptopia:onion" }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:fried_rice"
+  }
+}
